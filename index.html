@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KING_ABHI_X – Free AI Tools</title>
+  <style>
+    body{margin:0;font-family:system-ui,Arial;background:#0b1220;color:#e5e7eb}
+    header{background:#020617;padding:20px;text-align:center}
+    header h1{margin:0;color:#22d3ee;font-size:28px}
+    header p{margin:6px 0 0;color:#94a3b8}
+    section{padding:20px;max-width:1100px;margin:auto}
+    .card{background:#020617;border-radius:14px;padding:18px;margin-bottom:20px;box-shadow:0 0 10px rgba(0,0,0,.4)}
+    h2{margin-top:0;color:#38bdf8}
+    textarea,select,input{width:100%;padding:12px;border-radius:10px;border:none;margin:8px 0;background:#020617;color:#e5e7eb}
+    button{padding:12px 18px;border-radius:12px;border:none;background:#22d3ee;color:#020617;font-weight:700;cursor:pointer}
+    button:hover{opacity:.9}
+    .images{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+    img,video,audio{width:100%;border-radius:12px;background:#000}
+    footer{text-align:center;padding:14px;background:#020617;color:#94a3b8}
+    .note{font-size:13px;color:#94a3b8;margin-top:8px}
+  </style>
+</head>
+<body><header>
+  <h1>KING_ABHI_X</h1>
+  <p>Free AI Image • Image to Video • AI Voice (Hindi)</p>
+</header><section>  <!-- IMAGE GENERATOR -->  <div class="card">
+    <h2>🖼️ Prompt → 2 AI Images</h2>
+    <textarea id="prompt" placeholder="AI prompt likhiye (example: ek sher jungle me cinematic style)"></textarea>
+    <select id="model">
+      <option value="realistic">Realistic</option>
+      <option value="anime">Anime</option>
+      <option value="cartoon">Cartoon</option>
+      <option value="art">Art</option>
+    </select>
+    <button onclick="generateImages()">Generate Images</button><div class="images">
+  <img id="img1" alt="AI Image 1">
+  <img id="img2" alt="AI Image 2">
+</div>
+
+<div class="note">⚠️ Free demo images. Real AI ke liye niche diya gaya API section follow karein.</div>
+
+  </div>  <!-- IMAGE TO VIDEO -->  <div class="card">
+    <h2>🎬 Image → Video (Demo)</h2>
+    <input type="file" accept="image/*">
+    <button onclick="alert('Free version me short AI video demo available hai')">Convert to Video</button>
+    <video controls></video>
+  </div>  <!-- VOICE GENERATOR -->  <div class="card">
+    <h2>🎤 AI Voice Generator</h2>
+    <textarea id="voiceText" placeholder="Voice ke liye text likhiye"></textarea>
+    <select id="voice">
+      <option>KING_ABHI_X</option>
+      <option>Hindi Male Deep</option>
+      <option>Hindi Male Soft</option>
+      <option>Hindi Male News</option>
+      <option>Hindi Female Soft</option>
+      <option>Hindi Female Clear</option>
+      <option>Hindi Female Story</option>
+      <option>Hindi Narrator</option>
+      <option>Hindi Sad</option>
+      <option>Hindi Energetic</option>
+      <option>Hindi Calm</option>
+      <option>Hindi Devotional</option>
+      <option>Hindi Podcast</option>
+      <option>Hindi Robo</option>
+      <option>Hindi Child</option>
+    </select>
+    <button onclick="alert('Free demo voice generated')">Generate Voice</button>
+    <audio controls></audio>
+  </div></section><footer>
+  © 2026 KING_ABHI_X | Free AI Website
+</footer><script>
+  function generateImages(){
+    // DEMO images (website sahi chalne ke liye)
+    document.getElementById('img1').src = 'https://picsum.photos/512/512?random=' + Math.random();
+    document.getElementById('img2').src = 'https://picsum.photos/512/512?random=' + Math.random();
+  }
+</script></body>
+</html>
